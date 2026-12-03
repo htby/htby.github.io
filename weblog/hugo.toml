@@ -1,5 +1,5 @@
 baseURL = 'https://htby.github.io/weblog/'
-languageCode = 'ja'
+locale = 'ja'
 title = "htby's garden"
 theme = 'hugo-til'
 copyright = 'Yasuhiro Hatabe'
