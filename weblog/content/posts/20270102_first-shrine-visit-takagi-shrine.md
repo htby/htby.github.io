@@ -2,7 +2,7 @@
 date = '2027-01-02'
 draft = false
 title = '高木神社へ初詣'
-categories = ["時節"]
+categories = ["時節", "自転車"]
 images = ["/weblog/images/1000037829.png"]
 +++
 
